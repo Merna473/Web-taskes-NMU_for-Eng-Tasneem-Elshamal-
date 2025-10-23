@@ -1,0 +1,44 @@
+table,th,td{
+    width: auto; 
+    height: 0.1em;
+    
+}
+
+th{
+    padding: 40px;
+    background-color:rgb(211, 239, 221);
+    width: 200px;
+    height: 0.1px;
+}
+ img{
+    width: 90px;
+    height:80px;
+}
+.font_style {
+    font-family: Arial;
+    font-size: 16px;  
+    font-weight: bold;
+    text-align: center;
+
+}
+.search_box input[type="text"] {
+    padding: 8px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+    width: 150px; 
+    margin-left: 1060px;
+}
+ 
+.header_row {
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;
+    width: 100%; 
+    padding: 10px 10px 20px 10px;
+}
+
+ .product_title {
+    font-size: 1.6rem; 
+    font-weight: bold; 
+    
+}
