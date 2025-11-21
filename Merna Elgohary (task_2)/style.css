@@ -27,48 +27,34 @@ margin-bottom: 30px;
 
 .input {
     background-color: transparent; 
-    border: none;
-    
+    border: none;  
     border-bottom: 1px solid #ccc;  
     
      
     padding: 1.5em 0;  
-    
-     width: 100%; 
+    width: 100%; 
     margin: 8px 0;
     outline: none;
     font-size: 1.2em;
 }
-.remember-me {
-    /* للحفاظ على المربع والنص في نفس السطر */
+.remember_me {
     display: flex;
-    /* لجعلها تظهر من بداية السطر (يسار) */
     justify-content: flex-start;
-    /* لتوسيط المربع والنص عمودياً */
     align-items: center; 
-    
-    /* مسافة تحت حقول الإدخال */
     margin-top: 15px; 
-    /* مسافة قبل زر Log In */
     margin-bottom: 30px; 
-    
-    /* ضبط حجم الخط (مستخدمة سابقاً) */
     font-size: 14px; 
 }
 
-.login-button {
-    /* الخلفية المتدرجة (Gradient) */
-    background: linear-gradient(to right, #183755, #2b72ff); 
+.login_button {
     
-    /* خصائص الحجم والمظهر */
+    background: linear-gradient(to right, #183755, #2b72ff);    
     width: 70%; 
     color: white;
     padding: 12px 0; 
-    border: none; /* إزالة الحدود */
-    border-radius: 25px; /* حواف مستديرة */
-    font-size: 16px;
-    
-    /* التوسيط الأفقي */
+    border: none;  
+    border-radius: 25px;  
+    font-size: 16px; 
     display: block; 
     margin: 0 auto;
 }
