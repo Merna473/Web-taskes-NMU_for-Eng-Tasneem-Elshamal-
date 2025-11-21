@@ -27,10 +27,8 @@ margin-bottom: 30px;
 
 .input {
     background-color: transparent; 
-    border: none;  
-    border-bottom: 1px solid #ccc;  
-    
-     
+    border: none;
+    border-bottom: 1px solid #ccc;   
     padding: 1.5em 0;  
     width: 100%; 
     margin: 8px 0;
@@ -40,21 +38,20 @@ margin-bottom: 30px;
 .remember_me {
     display: flex;
     justify-content: flex-start;
-    align-items: center; 
-    margin-top: 15px; 
-    margin-bottom: 30px; 
-    font-size: 14px; 
+     align-items: center; 
+     margin-top: 15px; 
+     margin-bottom: 30px; 
+     font-size: 14px; 
 }
 
 .login_button {
-    
-    background: linear-gradient(to right, #183755, #2b72ff);    
+    background: linear-gradient(to right, #183755, #2b72ff); 
     width: 70%; 
     color: white;
     padding: 12px 0; 
     border: none;  
     border-radius: 25px;  
-    font-size: 16px; 
+    font-size: 16px;
     display: block; 
     margin: 0 auto;
 }
